@@ -6,8 +6,7 @@ calendar_view: [https://pub.dev/packages/calendar_view](https://www.youtube.com/
 
 TimeLines: [https://pub.dev/packages/timelines](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbkJVcTEyWnNDNGxlQ2N3OEtyajBCSEJLR19hd3xBQ3Jtc0ttQXhIcUJickJ0MnlWU2loRUdvVzJfcnFxTUZNTkVSTU8wZHg2NUZJTkRiY3RkUjJ4M1F5WEtYYlhWSkUwbkJLc3p0U092VUQtSURQMEt1YlRxV3NLdmlGMkNwLVFmZ0Y0NnVqVXlnd0FYTzJocl9UZw&q=https%3A%2F%2Fpub.dev%2Fpackages%2Ftimelines&v=sEID7kTP_hE)
 
-Fl_Chart: [https://pub.dev/packages/fl_chart](https://www.youtube.com/redirect?
-event=video_description&redir_token=QUFFLUhqa0lFRWQyWkN4b0IxLVkyMURNLU9zcWVaYkM4UXxBQ3Jtc0tseUNobUlsSWhmUk9ZQ25KYkRTQ1dJdEJMY0dnUVNTMnlUUTZCQTdOV3dSSGstTXBENE1sMDZiWDY4c1JnVTVtNTVnR2t4RWtVWHJOSTVHTDFyeGQwaXNUNFg1X2hOcUZvcTRlTVpqbUxCWVd2YmROYw&q=https%3A%2F%2Fpub.dev%2Fpackages%2Ffl_chart&v=sEID7kTP_hE)
+Fl_Chart: [https://pub.dev/packages/fl_chart](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa0lFRWQyWkN4b0IxLVkyMURNLU9zcWVaYkM4UXxBQ3Jtc0tseUNobUlsSWhmUk9ZQ25KYkRTQ1dJdEJMY0dnUVNTMnlUUTZCQTdOV3dSSGstTXBENE1sMDZiWDY4c1JnVTVtNTVnR2t4RWtVWHJOSTVHTDFyeGQwaXNUNFg1X2hOcUZvcTRlTVpqbUxCWVd2YmROYw&q=https%3A%2F%2Fpub.dev%2Fpackages%2Ffl_chart&v=sEID7kTP_hE)
 
 Flutter_svg: [https://pub.dev/packages/flutter_svg](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbjNsbEUxZlB6ZFVnN2pwMW9KajVMRlhRVkpuQXxBQ3Jtc0trRF9aV1BvZXpQZFVOWXl6NjZfeDJFejB4U2x6b0lWdi1DNk9tbGo4SDFDbU92aU1zMjNsWG5WbGFYeXdtNDhnT3E5Ml9hSm1WYXYxQW5uejNfbVJSbnRCQkFiZHRYWUxDR09vTGc4Qk9OZm1DN1FvOA&q=https%3A%2F%2Fpub.dev%2Fpackages%2Fflutter_svg&v=sEID7kTP_hE)
 
