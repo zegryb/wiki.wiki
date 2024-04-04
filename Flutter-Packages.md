@@ -1,8 +1,8 @@
 Welcome to the wiki wiki!
 
-[Get Widget](https://pub.dev/packages/getwidget): [https://pub.dev/packages/getwidget]
+[Get Widget](https://pub.dev/packages/getwidget)
 
-calendar_view: [https://pub.dev/packages/calendar_view]
+calendar_view(https://pub.dev/packages/calendar_view)
 TimeLines: [https://pub.dev/packages/timelines]
 
 Fl_Chart: [https://pub.dev/packages/fl_chart]
