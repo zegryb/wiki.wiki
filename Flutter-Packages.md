@@ -1,6 +1,6 @@
 Welcome to the wiki wiki!
 
-GetWidget: [https://pub.dev/packages/getwidget]
+[Get Widget](https://pub.dev/packages/getwidget): [https://pub.dev/packages/getwidget]
 
 calendar_view: [https://pub.dev/packages/calendar_view]
 TimeLines: [https://pub.dev/packages/timelines]
